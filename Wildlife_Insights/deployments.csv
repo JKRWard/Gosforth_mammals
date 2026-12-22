@@ -1,0 +1,19 @@
+project_id,deployment_id,placename,longitude,latitude,start_date,end_date,bait_type,bait_description,feature_type,feature_type_methodology,camera_id,camera_name,quiet_period,camera_functioning,sensor_height,height_other,sensor_orientation,orientation_other,plot_treatment,plot_treatment_description,detection_distance,subproject_name,subproject_design,event_name,event_description,event_type,recorded_by,remarks
+2004208,GNR 7 08/31/2020,GNR 7,-1.59884,55.02711,2020-08-31 00:00:00,2021-08-13 00:00:00,None,,None,Arboreal,2042138,Browning HD Pro,0,Camera Functioning,Canopy,,Parallel,,,,,,,,,,,Dates wrong on camera images
+2004208,GNR 11 09/02/2020,GNR 11,-1.60446,55.02778,2020-09-02 00:00:00,2020-10-20 00:00:00,None,,None,Arboreal,2042138,Browning HD Pro,0,Camera Functioning,Canopy,,Parallel,,,,,,,,,,,
+2004208,GNR 16 09/18/2020,GNR 16,-1.60552,55.02534,2020-09-18 00:00:00,2021-03-03 00:00:00,None,,None,Terrestrial,2042138,Browning HD Pro,0,Unknown Failure,Knee height,,Parallel,,,,,,,,,,,
+2004208,GNR 8 08/31/2020,GNR 8,-1.60174,55.02769,2020-08-31 00:00:00,2020-10-20 00:00:00,None,,None,Arboreal,2042138,Browning HD Pro,0,Camera Functioning,Canopy,,Parallel,,,,,,,,,,,
+2004208,GNR 18 09/18/2020,GNR 18,-1.6002,55.02407,2020-09-18 00:00:00,2021-03-03 00:00:00,None,,None,terrestrial,2047086,browning HD Pro 1,0,Camera Functioning,Knee height,,Parallel,,,,,,,,,,,
+2004208,GNR 5 09/01/2020,GNR 5,-1.59859,55.02905,2020-09-01 00:00:00,2020-10-19 00:00:00,None,,Other,Oak tree 10.5m high,2042935,browning HD Pro,0,Camera Functioning,Canopy,,Parallel,,,,,,,,,,,
+2004208,GNR 9 09/01/2020,GNR 9,-1.60257,55.02812,2020-09-01 00:00:00,2021-08-13 00:00:00,None,,None,Arboreal,2042138,Browning HD Pro,0,Camera Hardware Failure,Canopy,,Parallel,,,,,,,,,,,Dates on images wrong after 16/09/2020 and then camera dies
+2004208,GNR 12 09/02/2020,GNR 12,-1.6093,55.02655,2020-09-02 00:00:00,2021-08-13 00:00:00,None,,None,Arboreal,2042138,Browning HD Pro,0,Unknown Failure,Canopy,,Parallel,,,,,,,,,,,Photos end on 9/9/2020
+2004208,GNR 17 09/18/2020,GNR 17,-1.59834,55.02452,2020-09-18 00:00:00,2021-03-03 00:00:00,None,,None,Terrestrial,2042138,Browning HD Pro,0,Camera Functioning,Knee height,,Parallel,,,,,,,,,,,
+2004208,GNR 4 08/26/2020,GNR 4,-1.59409,55.02844,2020-08-26 00:00:00,2020-10-19 00:00:00,None,,None,,2042935,browning HD Pro,0,Camera Functioning,Knee height,,Parallel,,,,,,,,,,,
+2004208,GNR 14 09/03/2020,GNR 14,-1.59498,55.02421,2020-09-03 00:00:00,2020-10-19 00:00:00,None,,None,Arboreal,2042138,Browning HD Pro,0,Camera Functioning,Canopy,,Parallel,,,,,,,,,,,
+2004208,GNR 1 08/26/2020,GNR 1,-1.59669,55.02663,2020-08-26 00:00:00,2021-01-08 00:00:00,None,,None,terrestrial ,2042935,browning HD Pro,0,Camera Functioning,Knee height,,Parallel,,,,,,,,,,,
+2004208,GNR 2 08/26/2020,GNR 2,-1.5925,55.02616,2020-08-26 00:00:00,2020-10-19 00:00:00,None,,None,,2042935,browning HD Pro,0,Camera Functioning,Knee height,,Parallel,,,,,,,,,,,
+2004208,GNR 3 08/26/2020,GNR 3,-1.59354,55.02478,2020-08-26 00:00:00,2020-10-19 00:00:00,None,,None,terrestrial ,2042138,Browning HD Pro,0,Unknown Failure,Knee height,,Parallel,,,,,,,,,,,only 10 images were taken camera failed 
+2004208,GNR 6 08/31/2020,GNR 6,-1.59669,55.02663,2020-08-31 00:00:00,2021-08-13 00:00:00,None,,Other,Sycamore tree 10m,2042935,browning HD Pro,0,Camera Functioning,Canopy,,Parallel,,,,,,,,,,,
+2004208,GNR 10 09/02/2020,GNR 10,-1.59713,55.02467,2020-09-02 00:00:00,2021-08-13 00:00:00,None,,None,Arboreal,2042138,Browning HD Pro,0,Camera Hardware Failure,Canopy,,Parallel,,,,,,,,,,,Camera dates wrong from 11/12/2020
+2004208,GNR 13 09/03/2020,GNR 13,-1.59246,55.0272,2020-09-03 00:00:00,2020-10-19 00:00:00,None,,None,Arboreal,2042138,Browning HD Pro,0,Camera Functioning,Canopy,,Parallel,,,,,,,,,,,
+2004208,GNR 15 09/18/2020,GNR 15,-1.60034,55.02838,2020-09-18 00:00:00,2020-10-19 00:00:00,None,,None,Terrestrial,2042138,Browning HD Pro,0,Camera Functioning,Knee height,,Parallel,,,,,,,,,,,
